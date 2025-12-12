@@ -1,0 +1,45 @@
+@media screen and (max-width: 480px) {
+body {grid-template-columns: 1fr;}
+
+}
+
+
+@media screen and (min-width: 1025px) {
+    body { grid-template-columns: 2fr 1fr;}
+}
+
+ 
+@media screen and(min-width:1025) and(max-width:1367px){
+    body {grid-template-columns: 1fr 1fr;}
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: white;
+     font-family: Arial, Helvetica, sans-serif;
+    justify-content: center;
+    align-content: center;
+}
+
+
+.Accueil{
+    background-color: #e6f5eb;
+    border-left: 6px solid aqua;
+    border-right: 6px solid aqua;
+    border-top: 6px solid aqua;
+    border: 6px solid aqua;
+    padding: 1.5rem;
+    border-radius: 8px;
+    margin-bottom: 2rem;
+    text-align: center;
+}
+img{
+   
+    padding: 0 300px;
+   
+}
